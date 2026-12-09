@@ -13,7 +13,6 @@
 | 第 12 章　從模擬到實體 | TTL 版電路檔、實體照片、[firmware/](firmware/) |
 | 第 13 章　除錯實錄 | [A16D16/logi7400ic.circ](A16D16/logi7400ic.circ)（修改版 74 系列零件庫，原作 [r0the/logi7400](https://github.com/r0the/logi7400)，LGPL-3.0） |
 | 第 14 章　寫程式給自己的 CPU | [A16D16_HC/rps.txt](A16D16_HC/rps.txt)（剪刀石頭布）、組譯器 [sblasm](https://github.com/pondahai/sblasm) |
-| 書稿 | [manuscript/](manuscript/) |
 
 ---
 
