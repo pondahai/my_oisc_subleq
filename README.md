@@ -8,8 +8,8 @@
 | --- | --- |
 | 第 8 章　一個指令就夠了 | 網頁模擬器 [subleq_simulator](https://github.com/pondahai/subleq_simulator) |
 | 第 9 章　規格與架構 | [A16D16/](A16D16/)、[A16D16_HC/block_diagram.png](A16D16_HC/block_diagram.png) |
-| 第 10 章　從 A16D8 到 A16D16 | [A16D8/](A16D8/)（8 位元資料版）、[A16D16/](A16D16/) |
-| 第 11 章　控制單元與時序 | [A16D16_HC/oisc_D16A16bit_hc.circ](A16D16_HC/oisc_D16A16bit_hc.circ)（Logisim-evolution HC 版） |
+| 第 10 章　控制單元與時序 | [A16D16_HC/oisc_D16A16bit_hc.circ](A16D16_HC/oisc_D16A16bit_hc.circ)（Logisim-evolution HC 版） |
+| 第 11 章　從 A16D8 到 A16D16 | [A16D8/](A16D8/)（8 位元資料版）、[A16D16/](A16D16/) |
 | 第 12 章　從模擬到實體 | TTL 版電路檔、實體照片、[firmware/](firmware/) |
 | 第 13 章　除錯實錄 | [A16D16/logi7400ic.circ](A16D16/logi7400ic.circ)（修改版 74 系列零件庫，原作 [r0the/logi7400](https://github.com/r0the/logi7400)，LGPL-3.0） |
 | 第 14 章　寫程式給自己的 CPU | [A16D16_HC/rps.txt](A16D16_HC/rps.txt)（剪刀石頭布）、組譯器 [sblasm](https://github.com/pondahai/sblasm) |
