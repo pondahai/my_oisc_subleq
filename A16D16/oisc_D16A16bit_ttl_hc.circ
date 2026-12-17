@@ -42,7 +42,11 @@
 </a>
     </tool>
   </lib>
-  <lib desc="#I/O" name="5"/>
+  <lib desc="#I/O" name="5">
+    <tool name="RGB Video">
+      <a name="fixed" val="0#888 RGB (24 bit)"/>
+    </tool>
+  </lib>
   <lib desc="#Base" name="6">
     <tool name="Text Tool">
       <a name="font" val="SansSerif plain 12"/>
@@ -1044,6 +1048,108 @@
     <comp lib="1" loc="(1390,330)" name="OR Gate">
       <a name="facing" val="north"/>
     </comp>
+    <comp lib="1" loc="(1450,840)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1450,850)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1450,860)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1450,870)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1450,880)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1450,890)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1450,900)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1450,910)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1580,840)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1580,850)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1580,860)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1580,870)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1580,880)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1580,890)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1580,900)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1580,910)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1690,900)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(1690,910)" name="Buffer">
+      <a name="out" val="Z1"/>
+    </comp>
+    <comp lib="1" loc="(640,810)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,820)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,830)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,840)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,850)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,860)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,870)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,880)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,890)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,900)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,910)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,920)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,930)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,940)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,950)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
+    <comp lib="1" loc="(640,960)" name="Buffer">
+      <a name="out" val="0Z"/>
+    </comp>
     <comp lib="1" loc="(830,1860)" name="AND Gate">
       <a name="facing" val="south"/>
     </comp>
@@ -1085,6 +1191,16 @@
       <a name="font" val="SansSerif plain 72"/>
       <a name="text" val="DaHai's OISC SUBLEQ"/>
     </comp>
+    <comp lib="8" loc="(1450,930)" name="Pull Resistor">
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="8" loc="(1690,910)" name="Pull Resistor">
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="8" loc="(640,980)" name="Pull Resistor">
+      <a name="facing" val="north"/>
+      <a name="pull" val="1"/>
+    </comp>
     <comp lib="9" loc="(1070,1610)" name="IC_7476"/>
     <comp lib="9" loc="(1070,1810)" name="IC_7476"/>
     <comp lib="9" loc="(1080,110)" name="IC_74244">
@@ -1098,7 +1214,6 @@
     <comp lib="9" loc="(1370,1190)" name="IC_74273"/>
     <comp lib="9" loc="(1370,1330)" name="IC_74273"/>
     <comp lib="9" loc="(1370,1470)" name="IC_74273"/>
-    <comp lib="9" loc="(1450,860)" name="IC_7432"/>
     <comp lib="9" loc="(1590,240)" name="IC_74244">
       <a name="facing" val="west"/>
     </comp>
@@ -1111,12 +1226,9 @@
     <comp lib="9" loc="(1590,710)" name="IC_74244">
       <a name="facing" val="west"/>
     </comp>
-    <comp lib="9" loc="(1590,860)" name="IC_7432"/>
     <comp lib="9" loc="(1690,1780)" name="IC_7414"/>
     <comp lib="9" loc="(1710,1320)" name="IC_74240"/>
     <comp lib="9" loc="(1710,1500)" name="IC_74240"/>
-    <comp lib="9" loc="(1740,860)" name="IC_7432"/>
-    <comp lib="9" loc="(1920,860)" name="IC_7432"/>
     <comp lib="9" loc="(1980,1050)" name="IC_74283"/>
     <comp lib="9" loc="(1980,1230)" name="IC_74283"/>
     <comp lib="9" loc="(1980,1400)" name="IC_74283"/>
@@ -1143,56 +1255,56 @@
       <state path="/RAM@(1020,510)">
         <a name="contents">addr/data: 16 16
 compressed
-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&#13;
-1ikQpIh/vqqdlyP9A0na8uE=</a>
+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&#13;
+F4GsYyBIEf98ZXtbjvQforjz8w==</a>
       </state>
     </simulation>
     <wire from="(100,1510)" to="(360,1510)"/>
@@ -1503,6 +1615,14 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(1370,780)" to="(1660,780)"/>
     <wire from="(1380,380)" to="(1380,460)"/>
     <wire from="(1390,320)" to="(1390,330)"/>
+    <wire from="(1390,840)" to="(1430,840)"/>
+    <wire from="(1390,850)" to="(1430,850)"/>
+    <wire from="(1390,860)" to="(1430,860)"/>
+    <wire from="(1390,870)" to="(1430,870)"/>
+    <wire from="(1390,880)" to="(1430,880)"/>
+    <wire from="(1390,890)" to="(1430,890)"/>
+    <wire from="(1390,900)" to="(1430,900)"/>
+    <wire from="(1390,910)" to="(1430,910)"/>
     <wire from="(140,520)" to="(140,650)"/>
     <wire from="(140,520)" to="(250,520)"/>
     <wire from="(140,650)" to="(140,780)"/>
@@ -1530,27 +1650,24 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(1420,630)" to="(1490,630)"/>
     <wire from="(1450,1580)" to="(1450,1590)"/>
     <wire from="(1450,1590)" to="(1500,1590)"/>
-    <wire from="(1450,840)" to="(1490,840)"/>
-    <wire from="(1450,850)" to="(1480,850)"/>
-    <wire from="(1450,860)" to="(1470,860)"/>
-    <wire from="(1450,870)" to="(1460,870)"/>
-    <wire from="(1460,1020)" to="(1670,1020)"/>
+    <wire from="(1450,840)" to="(1450,850)"/>
+    <wire from="(1450,850)" to="(1450,860)"/>
+    <wire from="(1450,860)" to="(1450,870)"/>
+    <wire from="(1450,870)" to="(1450,880)"/>
+    <wire from="(1450,880)" to="(1450,890)"/>
+    <wire from="(1450,890)" to="(1450,900)"/>
+    <wire from="(1450,900)" to="(1450,910)"/>
+    <wire from="(1450,910)" to="(1450,930)"/>
+    <wire from="(1450,930)" to="(1580,930)"/>
     <wire from="(1460,1270)" to="(1460,1290)"/>
     <wire from="(1460,1290)" to="(1520,1290)"/>
-    <wire from="(1460,870)" to="(1460,1020)"/>
-    <wire from="(1470,1010)" to="(1660,1010)"/>
-    <wire from="(1470,860)" to="(1470,1010)"/>
-    <wire from="(1480,1000)" to="(1650,1000)"/>
     <wire from="(1480,1510)" to="(1480,1570)"/>
     <wire from="(1480,1510)" to="(1530,1510)"/>
     <wire from="(1480,700)" to="(1560,700)"/>
     <wire from="(1480,770)" to="(1730,770)"/>
-    <wire from="(1480,850)" to="(1480,1000)"/>
     <wire from="(1490,1470)" to="(1490,1570)"/>
     <wire from="(1490,1470)" to="(1570,1470)"/>
     <wire from="(1490,230)" to="(1490,300)"/>
-    <wire from="(1490,840)" to="(1490,990)"/>
-    <wire from="(1490,990)" to="(1640,990)"/>
     <wire from="(150,1030)" to="(150,1450)"/>
     <wire from="(150,1030)" to="(560,1030)"/>
     <wire from="(150,1450)" to="(360,1450)"/>
@@ -1577,16 +1694,16 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(1510,670)" to="(1570,670)"/>
     <wire from="(1520,1090)" to="(1520,1270)"/>
     <wire from="(1520,1090)" to="(1820,1090)"/>
-    <wire from="(1520,840)" to="(1530,840)"/>
-    <wire from="(1520,850)" to="(1530,850)"/>
-    <wire from="(1520,860)" to="(1530,860)"/>
-    <wire from="(1520,870)" to="(1530,870)"/>
-    <wire from="(1520,880)" to="(1530,880)"/>
-    <wire from="(1520,890)" to="(1530,890)"/>
-    <wire from="(1520,900)" to="(1530,900)"/>
+    <wire from="(1520,840)" to="(1560,840)"/>
+    <wire from="(1520,850)" to="(1560,850)"/>
+    <wire from="(1520,860)" to="(1560,860)"/>
+    <wire from="(1520,870)" to="(1560,870)"/>
+    <wire from="(1520,880)" to="(1560,880)"/>
+    <wire from="(1520,890)" to="(1560,890)"/>
+    <wire from="(1520,900)" to="(1560,900)"/>
     <wire from="(1520,910)" to="(1520,940)"/>
-    <wire from="(1520,910)" to="(1530,910)"/>
-    <wire from="(1520,940)" to="(1810,940)"/>
+    <wire from="(1520,910)" to="(1560,910)"/>
+    <wire from="(1520,940)" to="(1650,940)"/>
     <wire from="(1530,1050)" to="(1530,1270)"/>
     <wire from="(1530,1050)" to="(1860,1050)"/>
     <wire from="(1530,1510)" to="(1530,1570)"/>
@@ -1606,6 +1723,15 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(1570,1370)" to="(1570,1390)"/>
     <wire from="(1570,1470)" to="(1570,1520)"/>
     <wire from="(1570,670)" to="(1570,700)"/>
+    <wire from="(1580,840)" to="(1580,850)"/>
+    <wire from="(1580,850)" to="(1580,860)"/>
+    <wire from="(1580,860)" to="(1580,870)"/>
+    <wire from="(1580,860)" to="(2020,860)"/>
+    <wire from="(1580,870)" to="(1580,880)"/>
+    <wire from="(1580,880)" to="(1580,890)"/>
+    <wire from="(1580,890)" to="(1580,900)"/>
+    <wire from="(1580,900)" to="(1580,910)"/>
+    <wire from="(1580,910)" to="(1580,930)"/>
     <wire from="(1590,1320)" to="(1610,1320)"/>
     <wire from="(1590,1330)" to="(1610,1330)"/>
     <wire from="(1590,1340)" to="(1610,1340)"/>
@@ -1622,10 +1748,6 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(1590,1560)" to="(1610,1560)"/>
     <wire from="(1590,1570)" to="(1610,1570)"/>
     <wire from="(1590,1580)" to="(1610,1580)"/>
-    <wire from="(1590,840)" to="(1680,840)"/>
-    <wire from="(1590,850)" to="(1680,850)"/>
-    <wire from="(1590,860)" to="(1680,860)"/>
-    <wire from="(1590,870)" to="(1680,870)"/>
     <wire from="(1600,1360)" to="(1600,1410)"/>
     <wire from="(1600,1360)" to="(1610,1360)"/>
     <wire from="(1600,1410)" to="(1600,1540)"/>
@@ -1635,14 +1757,11 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(1600,1590)" to="(1600,1640)"/>
     <wire from="(1600,1590)" to="(1610,1590)"/>
     <wire from="(1600,1640)" to="(1630,1640)"/>
-    <wire from="(1640,880)" to="(1640,990)"/>
-    <wire from="(1640,880)" to="(1680,880)"/>
-    <wire from="(1650,890)" to="(1650,1000)"/>
-    <wire from="(1650,890)" to="(1680,890)"/>
-    <wire from="(1660,900)" to="(1660,1010)"/>
-    <wire from="(1660,900)" to="(1680,900)"/>
-    <wire from="(1670,910)" to="(1670,1020)"/>
-    <wire from="(1670,910)" to="(1680,910)"/>
+    <wire from="(1650,880)" to="(1650,900)"/>
+    <wire from="(1650,880)" to="(1840,880)"/>
+    <wire from="(1650,900)" to="(1670,900)"/>
+    <wire from="(1650,910)" to="(1650,940)"/>
+    <wire from="(1650,910)" to="(1670,910)"/>
     <wire from="(1680,790)" to="(2080,790)"/>
     <wire from="(1690,170)" to="(1730,170)"/>
     <wire from="(1690,1760)" to="(1770,1760)"/>
@@ -1653,6 +1772,9 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(1690,540)" to="(1730,540)"/>
     <wire from="(1690,640)" to="(1730,640)"/>
     <wire from="(1690,690)" to="(1730,690)"/>
+    <wire from="(1690,870)" to="(1690,900)"/>
+    <wire from="(1690,870)" to="(2010,870)"/>
+    <wire from="(1690,900)" to="(1690,910)"/>
     <wire from="(1710,200)" to="(1820,200)"/>
     <wire from="(1710,250)" to="(1770,250)"/>
     <wire from="(1710,350)" to="(1790,350)"/>
@@ -1673,10 +1795,6 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(1730,540)" to="(1730,640)"/>
     <wire from="(1730,640)" to="(1730,690)"/>
     <wire from="(1730,690)" to="(1730,770)"/>
-    <wire from="(1740,840)" to="(1860,840)"/>
-    <wire from="(1740,850)" to="(1860,850)"/>
-    <wire from="(1740,860)" to="(1800,860)"/>
-    <wire from="(1740,870)" to="(1790,870)"/>
     <wire from="(1750,1120)" to="(1750,1340)"/>
     <wire from="(1750,1120)" to="(1840,1120)"/>
     <wire from="(1750,1440)" to="(1750,1520)"/>
@@ -1695,28 +1813,19 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(1780,690)" to="(1820,690)"/>
     <wire from="(1790,230)" to="(1790,350)"/>
     <wire from="(1790,230)" to="(1820,230)"/>
-    <wire from="(1790,870)" to="(1790,890)"/>
-    <wire from="(1790,890)" to="(1860,890)"/>
     <wire from="(180,1200)" to="(180,1360)"/>
     <wire from="(180,1360)" to="(760,1360)"/>
     <wire from="(180,1670)" to="(180,1750)"/>
     <wire from="(1800,1230)" to="(1800,1580)"/>
     <wire from="(1800,1580)" to="(1860,1580)"/>
-    <wire from="(1800,860)" to="(1800,880)"/>
-    <wire from="(1800,880)" to="(1860,880)"/>
     <wire from="(1810,1190)" to="(1810,1400)"/>
     <wire from="(1810,1400)" to="(1860,1400)"/>
-    <wire from="(1810,870)" to="(1810,940)"/>
-    <wire from="(1810,870)" to="(1860,870)"/>
     <wire from="(1820,1090)" to="(1820,1230)"/>
     <wire from="(1820,1230)" to="(1860,1230)"/>
     <wire from="(1820,200)" to="(1820,210)"/>
     <wire from="(1820,240)" to="(1820,400)"/>
     <wire from="(1820,520)" to="(1820,680)"/>
     <wire from="(1820,710)" to="(1820,720)"/>
-    <wire from="(1820,860)" to="(1820,940)"/>
-    <wire from="(1820,860)" to="(1860,860)"/>
-    <wire from="(1820,940)" to="(1990,940)"/>
     <wire from="(1830,1160)" to="(1830,1290)"/>
     <wire from="(1830,1160)" to="(1990,1160)"/>
     <wire from="(1830,1290)" to="(1880,1290)"/>
@@ -1726,32 +1835,22 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(1830,1510)" to="(1830,1640)"/>
     <wire from="(1830,1510)" to="(1990,1510)"/>
     <wire from="(1830,1640)" to="(1880,1640)"/>
-    <wire from="(1830,900)" to="(1830,930)"/>
-    <wire from="(1830,900)" to="(1860,900)"/>
-    <wire from="(1830,930)" to="(1980,930)"/>
     <wire from="(1840,1090)" to="(1840,1120)"/>
     <wire from="(1840,1090)" to="(1860,1090)"/>
     <wire from="(1840,230)" to="(2080,230)"/>
     <wire from="(1840,700)" to="(2040,700)"/>
-    <wire from="(1840,910)" to="(1840,970)"/>
-    <wire from="(1840,910)" to="(1860,910)"/>
+    <wire from="(1840,880)" to="(1840,970)"/>
     <wire from="(1870,1110)" to="(1880,1110)"/>
     <wire from="(190,1040)" to="(460,1040)"/>
     <wire from="(190,610)" to="(190,1040)"/>
-    <wire from="(1920,840)" to="(1990,840)"/>
-    <wire from="(1920,850)" to="(1980,850)"/>
-    <wire from="(1920,860)" to="(2020,860)"/>
-    <wire from="(1920,870)" to="(2010,870)"/>
     <wire from="(1980,1070)" to="(1990,1070)"/>
     <wire from="(1980,1250)" to="(1990,1250)"/>
     <wire from="(1980,1420)" to="(1990,1420)"/>
     <wire from="(1980,1600)" to="(1990,1600)"/>
-    <wire from="(1980,850)" to="(1980,930)"/>
     <wire from="(1990,1070)" to="(1990,1160)"/>
     <wire from="(1990,1250)" to="(1990,1330)"/>
     <wire from="(1990,1420)" to="(1990,1510)"/>
     <wire from="(1990,1600)" to="(1990,1670)"/>
-    <wire from="(1990,840)" to="(1990,940)"/>
     <wire from="(200,1190)" to="(210,1190)"/>
     <wire from="(200,1200)" to="(210,1200)"/>
     <wire from="(2000,1050)" to="(2000,1140)"/>
@@ -1991,7 +2090,6 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(580,780)" to="(720,780)"/>
     <wire from="(580,890)" to="(580,1040)"/>
     <wire from="(580,890)" to="(600,890)"/>
-    <wire from="(620,960)" to="(660,960)"/>
     <wire from="(640,1590)" to="(690,1590)"/>
     <wire from="(640,1600)" to="(690,1600)"/>
     <wire from="(640,1610)" to="(770,1610)"/>
@@ -1999,11 +2097,23 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(640,1790)" to="(910,1790)"/>
     <wire from="(640,1800)" to="(710,1800)"/>
     <wire from="(640,1810)" to="(720,1810)"/>
-    <wire from="(660,840)" to="(660,960)"/>
-    <wire from="(660,960)" to="(740,960)"/>
-    <wire from="(670,1060)" to="(840,1060)"/>
-    <wire from="(670,790)" to="(670,1060)"/>
-    <wire from="(670,790)" to="(740,790)"/>
+    <wire from="(640,810)" to="(640,820)"/>
+    <wire from="(640,820)" to="(640,830)"/>
+    <wire from="(640,830)" to="(640,840)"/>
+    <wire from="(640,840)" to="(640,850)"/>
+    <wire from="(640,850)" to="(640,860)"/>
+    <wire from="(640,860)" to="(640,870)"/>
+    <wire from="(640,870)" to="(640,880)"/>
+    <wire from="(640,880)" to="(640,890)"/>
+    <wire from="(640,890)" to="(640,900)"/>
+    <wire from="(640,900)" to="(640,910)"/>
+    <wire from="(640,910)" to="(640,920)"/>
+    <wire from="(640,920)" to="(640,930)"/>
+    <wire from="(640,930)" to="(640,940)"/>
+    <wire from="(640,940)" to="(640,950)"/>
+    <wire from="(640,950)" to="(640,960)"/>
+    <wire from="(640,960)" to="(640,980)"/>
+    <wire from="(640,960)" to="(730,960)"/>
     <wire from="(690,1140)" to="(700,1140)"/>
     <wire from="(690,1280)" to="(700,1280)"/>
     <wire from="(690,1550)" to="(690,1590)"/>
@@ -2022,19 +2132,20 @@ jTa+DQItd2HQb1ds+ltz8G7dl1PP17V7myVFOgm9/sWj54njHA96o3zz1mdGY9vfvMdpTLwPiOhZ&#13
     <wire from="(720,550)" to="(720,630)"/>
     <wire from="(720,550)" to="(840,550)"/>
     <wire from="(720,630)" to="(720,780)"/>
+    <wire from="(730,1140)" to="(900,1140)"/>
     <wire from="(730,1620)" to="(730,1650)"/>
     <wire from="(730,1650)" to="(770,1650)"/>
     <wire from="(730,1670)" to="(730,1700)"/>
     <wire from="(730,1670)" to="(770,1670)"/>
-    <wire from="(740,1140)" to="(900,1140)"/>
+    <wire from="(730,960)" to="(730,1140)"/>
+    <wire from="(740,1060)" to="(840,1060)"/>
     <wire from="(740,1570)" to="(740,1620)"/>
     <wire from="(740,1570)" to="(880,1570)"/>
     <wire from="(740,1620)" to="(770,1620)"/>
     <wire from="(740,1640)" to="(740,1740)"/>
     <wire from="(740,1640)" to="(770,1640)"/>
-    <wire from="(740,590)" to="(740,790)"/>
+    <wire from="(740,590)" to="(740,1060)"/>
     <wire from="(740,590)" to="(880,590)"/>
-    <wire from="(740,960)" to="(740,1140)"/>
     <wire from="(750,1680)" to="(750,1750)"/>
     <wire from="(750,1680)" to="(770,1680)"/>
     <wire from="(760,1030)" to="(870,1030)"/>
