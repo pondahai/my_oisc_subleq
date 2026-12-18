@@ -61,7 +61,7 @@
       <a name="facing" val="north"/>
     </tool>
   </lib>
-  <lib desc="file#logi7400/logi7400ic_hc.circ" name="9"/>
+  <lib desc="file#logi7400\logi7400ic_hc.circ" name="9"/>
   <lib desc="#Audio" name="10"/>
   <main name="main"/>
   <options>
@@ -1191,6 +1191,9 @@
       <a name="font" val="SansSerif plain 72"/>
       <a name="text" val="DaHai's OISC SUBLEQ"/>
     </comp>
+    <comp lib="6" loc="(696,951)" name="Text">
+      <a name="text" val="==0xffff?"/>
+    </comp>
     <comp lib="8" loc="(1450,930)" name="Pull Resistor">
       <a name="facing" val="north"/>
     </comp>
@@ -1632,8 +1635,8 @@ F4GsYyBIEf98ZXtbjvQforjz8w==</a>
     <wire from="(140,910)" to="(250,910)"/>
     <wire from="(1400,380)" to="(1400,560)"/>
     <wire from="(1400,380)" to="(1410,380)"/>
-    <wire from="(1410,710)" to="(1410,950)"/>
-    <wire from="(1410,950)" to="(1550,950)"/>
+    <wire from="(1410,1000)" to="(1550,1000)"/>
+    <wire from="(1410,710)" to="(1410,1000)"/>
     <wire from="(1420,1050)" to="(1530,1050)"/>
     <wire from="(1420,1090)" to="(1520,1090)"/>
     <wire from="(1420,1190)" to="(1510,1190)"/>
@@ -1710,10 +1713,10 @@ F4GsYyBIEf98ZXtbjvQforjz8w==</a>
     <wire from="(1530,1570)" to="(1570,1570)"/>
     <wire from="(1540,980)" to="(1540,1590)"/>
     <wire from="(1540,980)" to="(2040,980)"/>
+    <wire from="(1550,1000)" to="(1550,1710)"/>
+    <wire from="(1550,1000)" to="(1730,1000)"/>
     <wire from="(1550,1710)" to="(1550,1770)"/>
     <wire from="(1550,1770)" to="(1630,1770)"/>
-    <wire from="(1550,950)" to="(1550,1710)"/>
-    <wire from="(1550,950)" to="(2010,950)"/>
     <wire from="(1560,1760)" to="(1630,1760)"/>
     <wire from="(1560,300)" to="(1560,700)"/>
     <wire from="(1560,300)" to="(1730,300)"/>
@@ -1758,7 +1761,7 @@ F4GsYyBIEf98ZXtbjvQforjz8w==</a>
     <wire from="(1600,1590)" to="(1610,1590)"/>
     <wire from="(1600,1640)" to="(1630,1640)"/>
     <wire from="(1650,880)" to="(1650,900)"/>
-    <wire from="(1650,880)" to="(1840,880)"/>
+    <wire from="(1650,880)" to="(1770,880)"/>
     <wire from="(1650,900)" to="(1670,900)"/>
     <wire from="(1650,910)" to="(1650,940)"/>
     <wire from="(1650,910)" to="(1670,910)"/>
@@ -1772,9 +1775,8 @@ F4GsYyBIEf98ZXtbjvQforjz8w==</a>
     <wire from="(1690,540)" to="(1730,540)"/>
     <wire from="(1690,640)" to="(1730,640)"/>
     <wire from="(1690,690)" to="(1730,690)"/>
-    <wire from="(1690,870)" to="(1690,900)"/>
-    <wire from="(1690,870)" to="(2010,870)"/>
     <wire from="(1690,900)" to="(1690,910)"/>
+    <wire from="(1690,900)" to="(1730,900)"/>
     <wire from="(1710,200)" to="(1820,200)"/>
     <wire from="(1710,250)" to="(1770,250)"/>
     <wire from="(1710,350)" to="(1790,350)"/>
@@ -1795,6 +1797,7 @@ F4GsYyBIEf98ZXtbjvQforjz8w==</a>
     <wire from="(1730,540)" to="(1730,640)"/>
     <wire from="(1730,640)" to="(1730,690)"/>
     <wire from="(1730,690)" to="(1730,770)"/>
+    <wire from="(1730,900)" to="(1730,1000)"/>
     <wire from="(1750,1120)" to="(1750,1340)"/>
     <wire from="(1750,1120)" to="(1840,1120)"/>
     <wire from="(1750,1440)" to="(1750,1520)"/>
@@ -1807,8 +1810,7 @@ F4GsYyBIEf98ZXtbjvQforjz8w==</a>
     <wire from="(1760,700)" to="(1820,700)"/>
     <wire from="(1770,220)" to="(1770,250)"/>
     <wire from="(1770,220)" to="(1820,220)"/>
-    <wire from="(1770,970)" to="(1770,1760)"/>
-    <wire from="(1770,970)" to="(1840,970)"/>
+    <wire from="(1770,880)" to="(1770,1760)"/>
     <wire from="(1780,570)" to="(1780,690)"/>
     <wire from="(1780,690)" to="(1820,690)"/>
     <wire from="(1790,230)" to="(1790,350)"/>
@@ -1839,7 +1841,6 @@ F4GsYyBIEf98ZXtbjvQforjz8w==</a>
     <wire from="(1840,1090)" to="(1860,1090)"/>
     <wire from="(1840,230)" to="(2080,230)"/>
     <wire from="(1840,700)" to="(2040,700)"/>
-    <wire from="(1840,880)" to="(1840,970)"/>
     <wire from="(1870,1110)" to="(1880,1110)"/>
     <wire from="(190,1040)" to="(460,1040)"/>
     <wire from="(190,610)" to="(190,1040)"/>
@@ -1861,7 +1862,6 @@ F4GsYyBIEf98ZXtbjvQforjz8w==</a>
     <wire from="(2000,1580)" to="(2040,1580)"/>
     <wire from="(2010,1130)" to="(2010,1140)"/>
     <wire from="(2010,1130)" to="(2040,1130)"/>
-    <wire from="(2010,870)" to="(2010,950)"/>
     <wire from="(2020,1140)" to="(2020,1150)"/>
     <wire from="(2020,1140)" to="(2040,1140)"/>
     <wire from="(2020,860)" to="(2020,960)"/>
